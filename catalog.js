@@ -48,7 +48,7 @@
         id: "fragaligence", title: "Fragaligence", category: "Womenswear collection / Kintsugi",
         cover: "assets/images/fragaligence-home-card.jpg",
         alt: "Fragaligence concept artwork pairing a blurred fashion figure with circular silhouette studies",
-        summary: "Fragaligence explores emotional imperfection through Kintsugi, translating vulnerability, anxiety and resilience into expressive womenswear. Research, distressed surfaces and sculptural silhouettes connect personal healing and garment making with the collection’s material language and six emotional chapters.",
+        summary: "Fragaligence explores emotional imperfection through Kintsugi, translating vulnerability, anxiety and resilience into expressive womenswear. Research, distressed surfaces and sculptural silhouettes connect healing and garment making with the collection’s material language and six emotional chapters.",
         images: [...fragaPages, ...fragaShoot, ...fragaSketches],
         links: [
           { label: "View the interactive lookbook", href: "https://heyzine.com/flip-book/e895ae4bf4.html", external: true },
