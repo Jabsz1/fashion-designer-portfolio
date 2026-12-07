@@ -28,7 +28,7 @@ jobs:
       - name: Reconstruct website files
         run: |
           mkdir -p _site
-          cat portfolio-site.tar.gz.part-* > /tmp/portfolio-site.tar.gz
+          cat website-package/portfolio-site.tar.gz.part-* > /tmp/portfolio-site.tar.gz
           tar -xzf /tmp/portfolio-site.tar.gz -C _site
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
