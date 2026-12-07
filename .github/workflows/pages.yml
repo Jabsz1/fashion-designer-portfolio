@@ -30,6 +30,7 @@ jobs:
           mkdir -p _site
           cat website-package/portfolio-site.tar.gz.part-* > /tmp/portfolio-site.tar.gz
           tar -xzf /tmp/portfolio-site.tar.gz -C _site
+          cp index.html script.js styles.css catalog.js _site/
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
         with:
