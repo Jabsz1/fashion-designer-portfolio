@@ -48,7 +48,7 @@
         id: "fragaligence", title: "Fragaligence", category: "Womenswear collection / Kintsugi",
         cover: "assets/images/fragaligence-home-card.jpg",
         alt: "Fragaligence concept artwork pairing a blurred fashion figure with circular silhouette studies",
-        summary: "A conceptual womenswear collection exploring emotional imperfection through Kintsugi. Vulnerability, anxiety, insecurity, resilience, healing and acceptance become experimental silhouettes, distressed surfaces and expressive fabric details.",
+        summary: "Fragaligence explores emotional imperfection through Kintsugi, translating vulnerability, anxiety and resilience into expressive womenswear. Research, distressed surfaces and sculptural silhouettes connect personal healing and garment making with the collection’s material language and six emotional chapters.",
         images: [...fragaPages, ...fragaShoot, ...fragaSketches],
         links: [
           { label: "View the interactive lookbook", href: "https://heyzine.com/flip-book/e895ae4bf4.html", external: true },
@@ -59,14 +59,14 @@
         id: "geometry", title: "Geometry", category: "Concept collection / Silhouette",
         cover: "assets/images/geometry-home-card.jpg",
         alt: "Geometry concept collage with sculptural form studies, contrasting colour rings and portrait details",
-        summary: "This project explores the relationship between geometry, exaggerated silhouettes, sculptural volumes and unconventional forms, inspired by Gareth Pugh’s avant-garde design philosophy. Drawing on bold shapes, dramatic proportions and contrasting dark tones, the conceptual collection comes to life through fashion illustration, watercolour, mixed media and experimental drawing techniques.",
+        summary: "Geometry studies how exaggerated silhouettes, sculptural volume and unconventional forms can shape a collection. Inspired by Gareth Pugh, bold proportions and dark contrasts emerge through fashion illustration, watercolour, mixed media and experimental drawing practice.",
         images: geometrySequence
       },
       {
         id: "neuromagination", title: "Neuromagination", category: "Concept collection / Cultural research",
         cover: "assets/images/neuromagination/01-concept-board.jpg",
         alt: "Opening concept board for Neuromagination, exploring the Makara motif and collection direction",
-        summary: "A conceptual fashion collection exploring Neuromagination through the reinterpretation of the traditional Sri Lankan Makara motif. It blends cultural heritage, contemporary luxury aesthetics, batik techniques and experimental textile manipulations to create imaginative, sculptural silhouettes for the avant-garde fashion label Eclipse.",
+        summary: "Neuromagination reinterprets Sri Lanka’s traditional Makara motif through cultural research, contemporary luxury and textile experimentation. Batik, material studies and sculptural silhouettes bring heritage into an imaginative collection developed for the avant-garde fashion label Eclipse.",
         images: [...neuroSequence, ...neuroPhotos]
       }
     ],
@@ -79,7 +79,7 @@
         coverAlt: "Selected commercial apparel design from Ashira’s client work"
       },
       {
-        id: "technical-development", title: "Apparel CAD & Technical Development", category: "Technical drawings / Tech packs",
+        id: "technical-development", title: "Apparel CAD & Technical Development", cardTitle: "Apparel CAD & Technical<br>Development", category: "Technical drawings / Tech packs",
         description: "Technical garment drawings, colourways and product-development pages prepared for review and production. The archive includes denim, sportswear, casualwear, cycling and sample work.",
         cardDescription: "Apparel drawings, colourways and technical packs for product development.",
         cover: "assets/images/apparel-cad-range-plan.png",
