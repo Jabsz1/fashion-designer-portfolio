@@ -3907,3 +3907,30 @@ dialog.lightbox.lightbox--neutral-art[open] { background: #e5e8e8; color: #23232
     top: 70px;
   }
 }
+
+/* Centered project filters stay in view on every work page. */
+@media (min-width: 860px) {
+  body:is([data-page-view="academic"], [data-page-view="professional"]) .work-index .work-filters {
+    position: sticky;
+    top: max(calc(var(--header-height) + 18px), calc(50svh - 96px));
+    max-height: calc(100svh - var(--header-height) - 28px);
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-inline: 8px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+  }
+}
+@media (max-width: 859px) {
+  body:is([data-page-view="academic"], [data-page-view="professional"]) .work-index .work-filters {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-inline: auto;
+    padding-inline: 8px;
+  }
+}
+.work-filters a { max-width: 100%; overflow-wrap: anywhere; }
+.dialog-project-head > p { min-height: 6.4em; }
